@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cosmicBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="45%" stop-color="#581c87"/>
+      <stop offset="78%" stop-color="#be185d"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+    <radialGradient id="nebula1" cx="28%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula2" cx="76%" cy="32%" r="44%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="220" fill="url(#cosmicBg)"/>
+  <rect width="600" height="220" fill="url(#nebula1)"/>
+  <rect width="600" height="220" fill="url(#nebula2)"/>
+  <circle cx="480" cy="110" r="34" fill="#f472b6" fill-opacity="0.32"/>
+  <ellipse cx="480" cy="112" rx="64" ry="13" transform="rotate(-14 480 112)" fill="none" stroke="#fde68a" stroke-opacity="0.65" stroke-width="3"/>
+  <circle cx="72" cy="40" r="2.2" fill="#ffffff"/>
+  <circle cx="145" cy="96" r="1.8" fill="#67e8f9"/>
+  <circle cx="195" cy="30" r="2.6" fill="#fef08a"/>
+  <circle cx="295" cy="52" r="2" fill="#ffffff"/>
+  <circle cx="355" cy="116" r="1.8" fill="#fbcfe8"/>
+  <circle cx="545" cy="44" r="2.4" fill="#ffffff"/>
+  <circle cx="520" cy="170" r="1.8" fill="#67e8f9"/>
+  <circle cx="88" cy="166" r="2.4" fill="#fde68a"/>
+  <path d="M244 74 L247 83 L256 86 L247 89 L244 98 L241 89 L232 86 L241 83 Z" fill="#fef08a"/>
+  <path d="M376 34 L378.5 41 L385.5 43.5 L378.5 46 L376 53 L373.5 46 L366.5 43.5 L373.5 41 Z" fill="#67e8f9"/>
+</svg>

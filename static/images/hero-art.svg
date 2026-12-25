@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="Colorful floating profile card illustration">
+  <defs>
+    <linearGradient id="bgBlob1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b9d" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="bgBlob2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="cardBanner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="48%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="50%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="miniCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="pillTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="pillPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#4f46e5" flood-opacity="0.22"/>
+    </filter>
+    <filter id="miniShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <clipPath id="bannerClip">
+      <rect x="190" y="64" width="260" height="96" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <!-- Soft colorful ambient shapes -->
+  <ellipse cx="185" cy="195" rx="145" ry="125" fill="url(#bgBlob1)"/>
+  <ellipse cx="460" cy="225" rx="140" ry="118" fill="url(#bgBlob2)"/>
+  <circle cx="330" cy="340" r="78" fill="#fbbf24" fill-opacity="0.16"/>
+
+  <!-- Floating decorative dots & sparkles -->
+  <circle cx="105" cy="95" r="14" fill="#fb7185" fill-opacity="0.85"/>
+  <circle cx="535" cy="92" r="10" fill="#2dd4bf" fill-opacity="0.9"/>
+  <circle cx="560" cy="295" r="18" fill="#fbbf24" fill-opacity="0.78"/>
+  <circle cx="88" cy="300" r="11" fill="#818cf8" fill-opacity="0.82"/>
+
+  <!-- Sparkle stars -->
+  <path d="M138 148 L143 162 L157 167 L143 172 L138 186 L133 172 L119 167 L133 162 Z" fill="#f59e0b"/>
+  <path d="M498 158 L502 169 L513 173 L502 177 L498 188 L494 177 L483 173 L494 169 Z" fill="#ec4899"/>
+  <path d="M518 332 L521 340 L529 343 L521 346 L518 354 L515 346 L507 343 L515 340 Z" fill="#06b6d4"/>
+
+  <!-- Back tilted accent card -->
+  <g transform="rotate(-9 235 220)" filter="url(#miniShadow)">
+    <rect x="115" y="106" width="160" height="205" rx="22" fill="#ffffff" fill-opacity="0.9"/>
+    <rect x="115" y="106" width="160" height="62" rx="22" fill="url(#miniCardGrad)"/>
+    <rect x="115" y="146" width="160" height="22" fill="url(#miniCardGrad)"/>
+    <circle cx="195" cy="170" r="24" fill="#fff7ed" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="195" cy="164" r="9" fill="#f97316"/>
+    <path d="M178 184 Q195 171 212 184" fill="#fb7185"/>
+    <rect x="148" y="212" width="94" height="10" rx="5" fill="#fed7aa"/>
+    <rect x="138" y="232" width="114" height="8" rx="4" fill="#ffedd5"/>
+    <rect x="155" y="250" width="80" height="8" rx="4" fill="#ffedd5"/>
+  </g>
+
+  <!-- Main hero profile card -->
+  <g filter="url(#cardShadow)">
+    <rect x="190" y="64" width="260" height="296" rx="26" fill="#ffffff"/>
+    <!-- Banner -->
+    <g clip-path="url(#bannerClip)">
+      <rect x="190" y="64" width="260" height="108" fill="url(#cardBanner)"/>
+      <circle cx="242" cy="84" r="46" fill="#fde047" fill-opacity="0.28"/>
+      <circle cx="408" cy="136" r="56" fill="#38bdf8" fill-opacity="0.32"/>
+      <path d="M190 132 Q255 102 325 130 T450 116 L450 175 L190 175 Z" fill="#ffffff" fill-opacity="0.22"/>
+    </g>
+    <!-- Cover flat edge under banner -->
+    <rect x="190" y="138" width="260" height="22" fill="url(#cardBanner)" opacity="0"/>
+
+    <!-- Overlapping circular avatar -->
+    <circle cx="320" cy="160" r="46" fill="#ffffff"/>
+    <circle cx="320" cy="160" r="40" fill="url(#avatarGrad)"/>
+    <!-- Stylized person inside avatar -->
+    <circle cx="320" cy="150" r="14" fill="#ffffff"/>
+    <path d="M294 185 C298 167, 342 167, 346 185 A40 40 0 0 1 294 185 Z" fill="#ffffff"/>
+    <!-- Verified dot -->
+    <circle cx="352" cy="188" r="11" fill="#ffffff"/>
+    <circle cx="352" cy="188" r="8" fill="#10b981"/>
+    <path d="M348.5 188 L351 190.5 L356 185.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Card text lines -->
+    <rect x="255" y="220" width="130" height="14" rx="7" fill="#1e1b4b"/>
+    <rect x="232" y="246" width="176" height="9" rx="4.5" fill="#cbd5e1"/>
+    <rect x="250" y="264" width="140" height="9" rx="4.5" fill="#e2e8f0"/>
+
+    <!-- Colorful tag pills -->
+    <rect x="235" y="290" width="76" height="22" rx="11" fill="url(#pillPink)"/>
+    <rect x="321" y="290" width="84" height="22" rx="11" fill="url(#pillTeal)"/>
+
+    <!-- Footer status bar -->
+    <rect x="258" y="328" width="124" height="12" rx="6" fill="#d1fae5"/>
+    <circle cx="272" cy="334" r="3.5" fill="#059669"/>
+    <rect x="282" y="331.5" width="86" height="5" rx="2.5" fill="#059669" fill-opacity="0.65"/>
+  </g>
+
+  <!-- Floating color palette badge on right -->
+  <g transform="translate(425, 224) rotate(8)" filter="url(#miniShadow)">
+    <rect x="0" y="0" width="114" height="62" rx="16" fill="#ffffff"/>
+    <circle cx="24" cy="24" r="10" fill="#ec4899"/>
+    <circle cx="48" cy="24" r="10" fill="#8b5cf6"/>
+    <circle cx="72" cy="24" r="10" fill="#06b6d4"/>
+    <circle cx="94" cy="24" r="8" fill="#fbbf24"/>
+    <rect x="16" y="42" width="82" height="7" rx="3.5" fill="#e2e8f0"/>
+  </g>
+
+  <!-- Floating image icon chip top left -->
+  <g transform="translate(116, 70) rotate(-10)" filter="url(#miniShadow)">
+    <rect x="0" y="0" width="54" height="54" rx="15" fill="#0ea5e9"/>
+    <circle cx="18" cy="18" r="5" fill="#fde047"/>
+    <path d="M8 40 L21 26 L31 35 L39 27 L46 40 Z" fill="#ffffff" fill-opacity="0.92"/>
+  </g>
+</svg>

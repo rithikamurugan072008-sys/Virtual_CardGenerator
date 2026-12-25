@@ -10,7 +10,7 @@ A full-stack web application built with **Python Flask**, **HTML5**, **CSS3**, a
 - **Live Bio Character Counter**: Displays `0 / 200` and visually highlights when approaching or exceeding the limit.
 - **Clear Error Feedback**: HTTP `400` JSON errors from Flask are displayed clearly in an accessible alert banner.
 - **Image Fallback Handling**: If a valid `https://` URL fails to load, the card gracefully falls back to user initials.
-- **Responsive Modern UI**: Clean two-column layout on desktop that stacks smoothly on mobile and tablet screens.
+- **Responsive Modern UI**: Clean two-column layout on desktop with custom SVG illustrations, vibrant ambient gradients, selectable card cover themes (`Aurora`, `Sunset`, `Ocean`, `Cosmic`), and one-click sample HTTPS avatar chips that stack smoothly on mobile and tablet screens.
 
 ## Tech Stack
 
@@ -32,7 +32,14 @@ user-profile-card-generator/
 │   └── index.html
 └── static/
     ├── style.css
-    └── script.js
+    ├── script.js
+    └── images/
+        ├── hero-art.svg
+        ├── empty-preview.svg
+        ├── cover-aurora.svg
+        ├── cover-sunset.svg
+        ├── cover-ocean.svg
+        └── cover-cosmic.svg
 ```
 
 ## Getting Started

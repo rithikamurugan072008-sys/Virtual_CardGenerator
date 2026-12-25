@@ -7,11 +7,35 @@
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
+  <!-- Decorative Colorful Background Blobs -->
+  <div class="bg-orb orb-pink" aria-hidden="true"></div>
+  <div class="bg-orb orb-cyan" aria-hidden="true"></div>
+  <div class="bg-orb orb-amber" aria-hidden="true"></div>
+
   <div class="page-wrapper">
+    <!-- Hero Header with Custom Illustration -->
     <header class="site-header">
-      <div class="header-badge">Flask + Fetch API</div>
-      <h1>User Profile Card Generator</h1>
-      <p class="subtitle">Create a profile card using your details.</p>
+      <div class="hero-copy">
+        <div class="header-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Flask + Fetch API
+        </div>
+        <h1>User Profile Card Generator</h1>
+        <p class="subtitle">Create a profile card using your details.</p>
+        <div class="feature-pills" aria-hidden="true">
+          <span class="pill pill-pink">Vibrant Themes</span>
+          <span class="pill pill-teal">Live Validation</span>
+          <span class="pill pill-amber">Instant Preview</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img
+          src="{{ url_for('static', filename='images/hero-art.svg') }}"
+          alt="Colorful floating profile card illustration"
+          class="hero-image"
+        >
+      </div>
     </header>
 
     <main class="main-grid">
@@ -29,7 +53,15 @@
 
         <form id="profile-form" novalidate>
           <div class="form-group">
-            <label for="name">Name</label>
+            <label for="name" class="field-label">
+              <span class="label-icon icon-violet" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              Name
+            </label>
             <input
               type="text"
               id="name"
@@ -41,7 +73,15 @@
 
           <div class="form-group">
             <div class="label-row">
-              <label for="bio">Bio</label>
+              <label for="bio" class="field-label">
+                <span class="label-icon icon-pink" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 20h9"></path>
+                    <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                  </svg>
+                </span>
+                Bio
+              </label>
               <span id="bio-counter" class="char-counter" data-max="{{ max_bio_length }}">
                 0 / {{ max_bio_length }}
               </span>
@@ -55,7 +95,16 @@
           </div>
 
           <div class="form-group">
-            <label for="image_url">Image URL</label>
+            <label for="image_url" class="field-label">
+              <span class="label-icon icon-teal" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3" ry="3"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+              </span>
+              Image URL
+            </label>
             <input
               type="text"
               id="image_url"
@@ -64,6 +113,127 @@
               autocomplete="url"
             >
             <p class="field-hint">Must be a valid URL starting with <code>https://</code></p>
+
+            <!-- Quick-Pick Sample HTTPS Avatars -->
+            <div class="sample-avatars" aria-label="Sample avatar URLs">
+              <span class="picker-caption">Try a sample avatar:</span>
+              <div class="avatar-chips">
+                <button
+                  type="button"
+                  class="avatar-chip chip-pink"
+                  data-url="https://api.dicebear.com/9.x/adventurer/svg?seed=Rithika&backgroundColor=ffd5dc"
+                  title="Use Rithika sample avatar"
+                >
+                  <img
+                    src="https://api.dicebear.com/9.x/adventurer/svg?seed=Rithika&backgroundColor=ffd5dc"
+                    alt="Rithika avatar"
+                    referrerpolicy="no-referrer"
+                  >
+                  <span>Rithika</span>
+                </button>
+                <button
+                  type="button"
+                  class="avatar-chip chip-violet"
+                  data-url="https://api.dicebear.com/9.x/lorelei/svg?seed=Maya&backgroundColor=c0aede"
+                  title="Use Maya sample avatar"
+                >
+                  <img
+                    src="https://api.dicebear.com/9.x/lorelei/svg?seed=Maya&backgroundColor=c0aede"
+                    alt="Maya avatar"
+                    referrerpolicy="no-referrer"
+                  >
+                  <span>Maya</span>
+                </button>
+                <button
+                  type="button"
+                  class="avatar-chip chip-teal"
+                  data-url="https://api.dicebear.com/9.x/avataaars/svg?seed=Arjun&backgroundColor=b6e3f4"
+                  title="Use Arjun sample avatar"
+                >
+                  <img
+                    src="https://api.dicebear.com/9.x/avataaars/svg?seed=Arjun&backgroundColor=b6e3f4"
+                    alt="Arjun avatar"
+                    referrerpolicy="no-referrer"
+                  >
+                  <span>Arjun</span>
+                </button>
+                <button
+                  type="button"
+                  class="avatar-chip chip-amber"
+                  data-url="https://api.dicebear.com/9.x/bottts/svg?seed=Spark&backgroundColor=ffdfbf"
+                  title="Use Bot sample avatar"
+                >
+                  <img
+                    src="https://api.dicebear.com/9.x/bottts/svg?seed=Spark&backgroundColor=ffdfbf"
+                    alt="Bot avatar"
+                    referrerpolicy="no-referrer"
+                  >
+                  <span>Bot</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Cover Theme Picker -->
+          <div class="form-group">
+            <span class="field-label picker-heading">
+              <span class="label-icon icon-amber" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+                  <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+                  <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+                  <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+                  <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path>
+                </svg>
+              </span>
+              Card Cover Theme
+            </span>
+            <div class="theme-picker" role="radiogroup" aria-label="Choose card cover theme">
+              <button
+                type="button"
+                class="theme-swatch is-active"
+                data-theme="aurora"
+                data-cover="{{ url_for('static', filename='images/cover-aurora.svg') }}"
+                role="radio"
+                aria-checked="true"
+              >
+                <img src="{{ url_for('static', filename='images/cover-aurora.svg') }}" alt="Aurora cover preview">
+                <span>Aurora</span>
+              </button>
+              <button
+                type="button"
+                class="theme-swatch"
+                data-theme="sunset"
+                data-cover="{{ url_for('static', filename='images/cover-sunset.svg') }}"
+                role="radio"
+                aria-checked="false"
+              >
+                <img src="{{ url_for('static', filename='images/cover-sunset.svg') }}" alt="Sunset cover preview">
+                <span>Sunset</span>
+              </button>
+              <button
+                type="button"
+                class="theme-swatch"
+                data-theme="ocean"
+                data-cover="{{ url_for('static', filename='images/cover-ocean.svg') }}"
+                role="radio"
+                aria-checked="false"
+              >
+                <img src="{{ url_for('static', filename='images/cover-ocean.svg') }}" alt="Ocean cover preview">
+                <span>Ocean</span>
+              </button>
+              <button
+                type="button"
+                class="theme-swatch"
+                data-theme="cosmic"
+                data-cover="{{ url_for('static', filename='images/cover-cosmic.svg') }}"
+                role="radio"
+                aria-checked="false"
+              >
+                <img src="{{ url_for('static', filename='images/cover-cosmic.svg') }}" alt="Cosmic cover preview">
+                <span>Cosmic</span>
+              </button>
+            </div>
           </div>
 
           <button type="submit" id="submit-btn" class="btn-primary">
@@ -81,14 +251,13 @@
 
         <div id="card-container" class="card-container" aria-live="polite">
           <div class="empty-state">
-            <div class="empty-avatar" aria-hidden="true">
-              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                <circle cx="12" cy="7" r="4"></circle>
-              </svg>
-            </div>
+            <img
+              src="{{ url_for('static', filename='images/empty-preview.svg') }}"
+              alt="Empty profile card preview"
+              class="empty-illustration"
+            >
             <h3>No profile card yet</h3>
-            <p>Fill out the form and click <strong>Generate Profile Card</strong> to create one.</p>
+            <p>Fill out the form, pick a colorful theme, and click <strong>Generate Profile Card</strong>.</p>
           </div>
         </div>
       </section>
