@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile Card Generator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="site-header">
+      <div class="header-badge">Flask + Fetch API</div>
+      <h1>User Profile Card Generator</h1>
+      <p class="subtitle">Create a profile card using your details.</p>
+    </header>
+
+    <main class="main-grid">
+      <!-- Input Form Card -->
+      <section class="panel form-panel" aria-labelledby="form-heading">
+        <h2 id="form-heading" class="panel-title">Profile Details</h2>
+        <p class="panel-description">
+          Your details are validated on the Flask server before the card is generated.
+        </p>
+
+        <div id="error-banner" class="error-banner" role="alert" aria-live="polite" hidden>
+          <span class="error-icon" aria-hidden="true">!</span>
+          <span id="error-message"></span>
+        </div>
+
+        <form id="profile-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="e.g. Rithika"
+              autocomplete="name"
+            >
+          </div>
+
+          <div class="form-group">
+            <div class="label-row">
+              <label for="bio">Bio</label>
+              <span id="bio-counter" class="char-counter" data-max="{{ max_bio_length }}">
+                0 / {{ max_bio_length }}
+              </span>
+            </div>
+            <textarea
+              id="bio"
+              name="bio"
+              rows="4"
+              placeholder="Tell us a little about yourself..."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="image_url">Image URL</label>
+            <input
+              type="text"
+              id="image_url"
+              name="image_url"
+              placeholder="https://example.com/image.jpg"
+              autocomplete="url"
+            >
+            <p class="field-hint">Must be a valid URL starting with <code>https://</code></p>
+          </div>
+
+          <button type="submit" id="submit-btn" class="btn-primary">
+            Generate Profile Card
+          </button>
+        </form>
+      </section>
+
+      <!-- Dynamic Profile Card Preview Area -->
+      <section class="panel preview-panel" aria-labelledby="preview-heading">
+        <h2 id="preview-heading" class="panel-title">Generated Profile Card</h2>
+        <p class="panel-description">
+          Rendered dynamically from the JSON response returned by <code>POST /profile</code>.
+        </p>
+
+        <div id="card-container" class="card-container" aria-live="polite">
+          <div class="empty-state">
+            <div class="empty-avatar" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3>No profile card yet</h3>
+            <p>Fill out the form and click <strong>Generate Profile Card</strong> to create one.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Built with Python, Flask, HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
